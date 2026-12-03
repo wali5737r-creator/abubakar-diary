@@ -1,0 +1,28 @@
+name: abubakar_diary
+description: "Abubakar Diary - a personal poetry diary with a book feel. Write, organise and keep your sher offline on your phone."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  share_plus: ^13.3.1
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/
+  fonts:
+    - family: Nastaliq
+      fonts:
+        - asset: assets/fonts/NotoNastaliqUrdu.ttf
